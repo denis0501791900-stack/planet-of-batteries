@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planet of Batteries — Харків</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f7ff;
+  color: #172554;
+}
+header {
+  background: linear-gradient(120deg,#073b91,#087de0,#12b8d5);
+  color: white;
+  padding: 25px 7%;
+}
+.logo { font-size: 28px; font-weight: bold; }
+nav { margin-top: 22px; display:flex; flex-wrap:wrap; gap:20px; }
+nav a { color:white; text-decoration:none; font-weight:bold; }
+.hero {
+  padding: 65px 7%;
+  background: linear-gradient(120deg,#0754b5,#12b9d5);
+  color:white;
+}
+.hero h1 { font-size: clamp(32px,6vw,55px); margin:0 0 18px; }
+.hero p { font-size:19px; line-height:1.5; }
+.hero button {
+  background:#ffca28; border:0; padding:15px 25px;
+  border-radius:10px; font-weight:bold; font-size:16px;
+  cursor:pointer;
+}
+section { padding:40px 7%; }
+h2 { font-size:30px; }
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:20px;
+}
+.card {
+  background:white; padding:25px; border-radius:18px;
+  box-shadow:0 5px 20px #153b7015;
+  border-bottom:5px solid #09a9d5;
+}
+.card h3 { color:#0754b5; }
+.card p { line-height:1.5; }
+.info {
+  background:#e0f2fe; border-radius:18px; padding:25px;
+  line-height:1.7;
+}
+footer {
+  background:#082d67; color:white; padding:30px 7%;
+  line-height:1.7;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🌎 PLANET OF BATTERIES</div>
+  <nav>
+    <a href="#home">Головна</a>
+    <a href="#catalog">Каталог</a>
+    <a href="#about">Про магазин</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>Енергія для твого світу!</h1>
+  <p>Акумулятори, джерела безперебійного живлення та інвертори.</p>
+  <a href="#catalog"><button>Переглянути каталог</button></a>
+</div>
+
+<section id="catalog">
+  <h2>⚡ Наш асортимент</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🚗 Автомобільні акумулятори</h3>
+      <p>Акумулятори для легкових та вантажних автомобілів.</p>
+    </div>
+    <div class="card">
+      <h3>🏍️ Мотоциклетні акумулятори</h3>
+      <p>Акумулятори для мотоциклів та скутерів.</p>
+    </div>
+    <div class="card">
+      <h3>🔋 ДБЖ (UPS)</h3>
+      <p>Джерела безперебійного живлення для вашої техніки.</p>
+    </div>
+    <div class="card">
+      <h3>🔌 Інвертори</h3>
+      <p>Обладнання для резервного електроживлення.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>Про наш магазин</h2>
+  <div class="info">
+    <p><b>Planet of Batteries</b> — магазин акумуляторів та обладнання для резервного живлення у Харкові.</p>
+    <p>Допоможемо підібрати рішення для вашого автомобіля та дому.</p>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>📍 Контакти</h2>
+  <div class="info">
+    <b>Адреса магазину:</b><br>
+    м. Харків, проспект Аерокосмічний, 152А
+    <p>Телефон: інформація незабаром</p>
+  </div>
+</section>
+
+<footer>
+  <b>🌎 PLANET OF BATTERIES</b><br>
+  Магазин акумуляторів та обладнання для резервного живлення.<br>
+  Харків, Україна.
+</footer>
+</body>
+</html>
